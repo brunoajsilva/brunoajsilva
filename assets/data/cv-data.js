@@ -13,10 +13,10 @@ window.CV = {
     { label: "GitHub", url: "https://github.com/brunoajsilva" }
   ],
   summary: [
-    ".NET Lead with 10+ years delivering web and back-end systems, currently leading back-end development across four business units at Millennium BCP.",
+    ".NET Lead with 10+ years delivering web and back-end systems, currently leading back-end development across four business units at a private bank, in retail banking.",
     "I combine hands-on engineering with delivery planning and team leadership to ship reliable software at scale, from banking systems serving 2M+ customers to tools I build and publish on my own."
   ],
-  current: { title: ".NET Lead", company: "ITSector", client: "Millennium BCP", since: "2023-01" },
+  current: { title: ".NET Lead", company: "ITSector", client: "Private bank, retail banking", since: "2023-01" },
 
   /* Skill groups: each group keeps its colour everywhere (sage, lavender, sand). */
   skills: {
@@ -34,7 +34,7 @@ window.CV = {
   experience: [
     {
       company: "ITSector",
-      client: "Millennium BCP",
+      client: "Private bank, retail banking",
       where: "Aveiro, Portugal · Hybrid",
       positions: [
         {

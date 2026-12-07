@@ -1,6 +1,6 @@
 # Bruno Silva
 
-.NET Lead & Senior Back-End Consultant in Coimbra, Portugal. I lead back-end development across four business units at Millennium BCP (via ITSector), building the micro-services behind mobile app flows used by 2M+ customers.
+.NET Lead & Senior Back-End Consultant in Coimbra, Portugal. I lead back-end development across four business units at a private bank in retail banking (via ITSector), building the micro-services behind mobile app flows used by 2M+ customers.
 
 **CV:** [brunoajsilva.github.io/brunoajsilva](https://brunoajsilva.github.io/brunoajsilva/) · [PDF](cv/bruno-silva-cv.pdf) · [LinkedIn](https://www.linkedin.com/in/brunoajsilva/)
 

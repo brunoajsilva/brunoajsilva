@@ -124,7 +124,7 @@
       el('span', { class: 'anchor__logo', 'aria-hidden': 'true' }, [initials(cur.company)]),
       el('div', null, [
         el('p', { class: 'anchor__title' }, [curPos.title]),
-        el('p', { class: 'anchor__sub' }, [cur.company + ' @ ' + cur.client + ' · ' + cur.where])
+        el('p', { class: 'anchor__sub' }, [cur.company + ' · ' + cur.client + ' · ' + cur.where])
       ])
     ]),
     el('p', { class: 'anchor__note' }, [el('b', null, ['Building now: ']), 'the micro-services behind the bank’s critical mobile flows — personal data, cards lifecycle, salary advances and personal savings.']),
@@ -191,7 +191,7 @@
       el('div', { class: 'job__head' }, [
         el('span', { class: 'job__logo', style: isCurrent ? 'background:#DDEBE4;color:#1D4433' : 'background:#F6F5F3;color:#141414', 'aria-hidden': 'true' }, [initials(job.company)]),
         el('div', { class: 'job__titles' }, [
-          el('h3', null, [job.company, job.client ? el('span', null, [' @ ' + job.client]) : null]),
+          el('h3', null, [job.company, job.client ? el('span', null, [' · ' + job.client]) : null]),
           el('p', { class: 'job__meta' }, [job.where || ''])
         ]),
         el('div', { class: 'job__span' }, [
@@ -285,7 +285,7 @@
         segs.push({
           lane: own ? 1 : 0, start: pos.start, end: pos.end,
           label: (job.company === 'ITSector' ? (pos.end ? 'Consultant' : 'Lead') + ' · ITSector' : job.company.split(' – ')[0]),
-          full: pos.title + ' · ' + job.company + (job.client ? ' @ ' + job.client : '') + ' · ' + fmt(pos.start) + ' – ' + fmt(pos.end),
+          full: pos.title + ' · ' + job.company + (job.client ? ' · ' + job.client : '') + ' · ' + fmt(pos.start) + ' – ' + fmt(pos.end),
           kind: !pos.end ? 'now' : own ? 'side' : intern ? 'intern' : 'work',
           go: function () { openRole(job._posEls[pi]); }
         });
