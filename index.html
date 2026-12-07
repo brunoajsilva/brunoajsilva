@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bruno Silva — .NET Lead &amp; Senior Back-End Consultant</title>
+  <meta name="description" content=".NET Lead with 10+ years building web and back-end systems, leading back-end development across four business units at Millennium BCP. Author of Claude for Visual Studio and Developer SecondBrain.">
+  <meta name="author" content="Bruno Silva">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Bruno Silva — .NET Lead &amp; Senior Back-End Consultant">
+  <meta property="og:description" content=".NET Lead with 10+ years building web and back-end systems. Coimbra, Portugal.">
+  <meta name="theme-color" content="#F3F2EF">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23141414'/%3E%3Ctext x='32' y='41' font-family='Arial,sans-serif' font-size='24' font-weight='500' fill='%23FFFFFF' text-anchor='middle'%3EBS%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script src="assets/data/cv-data.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="shell">
+    <nav class="nav" aria-label="Sections">
+      <a class="brand" href="#top" aria-label="Bruno Silva, back to top">
+        <span class="brand__mark" aria-hidden="true">BS</span>
+        <span class="brand__name">Bruno Silva<span>.NET Lead</span></span>
+      </a>
+      <ul class="nav__links">
+        <li><a href="#career">Career</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+      </ul>
+      <a class="btn btn--dark" href="cv/bruno-silva-cv.pdf" download>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+        <span>CV (PDF)</span>
+      </a>
+    </nav>
+
+    <main id="main">
+      <!-- Hero: name + dark anchor -->
+      <section class="hero" id="top" aria-label="Introduction">
+        <header class="hello">
+          <p class="hello__kicker mono" id="kicker"></p>
+          <h1 class="hello__name"><span id="name"></span><span class="hello__dot">.</span></h1>
+          <p class="hello__role" id="role"></p>
+          <p class="hello__summary" id="summary"></p>
+          <ul class="contact" id="contact"></ul>
+        </header>
+        <article class="anchor" id="anchor" aria-label="Current role"></article>
+      </section>
+
+      <!-- Tonal tiles: each tone has one meaning -->
+      <section class="tiles" aria-label="At a glance" id="tiles"></section>
+
+      <!-- Career timeline -->
+      <section class="card career" id="career" aria-labelledby="career-h">
+        <div class="card__head">
+          <h2 id="career-h" class="h2">Career at a glance</h2>
+          <p class="hint">Select a role to open it below</p>
+        </div>
+        <div class="career__chart" id="career-chart"></div>
+      </section>
+
+      <!-- Skills + filter -->
+      <section class="card" id="skills" aria-labelledby="skills-h">
+        <div class="card__head">
+          <h2 id="skills-h" class="h2">Skills</h2>
+          <div class="segmented" role="group" aria-label="Skill group" id="skill-groups"></div>
+        </div>
+        <p class="hint">Select a skill to see the roles and projects where I used it.</p>
+        <div class="skillgroups" id="skill-list"></div>
+        <div class="filterbar" id="filter-status" role="status" aria-live="polite"></div>
+      </section>
+
+      <!-- Experience -->
+      <section class="block" id="experience" aria-labelledby="exp-h">
+        <div class="block__head">
+          <h2 id="exp-h" class="label">Work experience</h2>
+          <div class="segmented segmented--small" role="group" aria-label="Show details">
+            <button type="button" id="collapse-all" aria-pressed="true">Summary</button>
+            <button type="button" id="expand-all" aria-pressed="false">All details</button>
+          </div>
+        </div>
+        <div class="jobs" id="jobs"></div>
+        <button type="button" class="more" id="show-earlier" aria-expanded="false" aria-controls="jobs-earlier"></button>
+        <div class="jobs" id="jobs-earlier" hidden></div>
+      </section>
+
+      <!-- Projects -->
+      <section class="block" id="projects" aria-labelledby="proj-h">
+        <div class="block__head">
+          <h2 id="proj-h" class="label">Projects &amp; open source</h2>
+          <a class="textlink" href="https://github.com/brunoajsilva?tab=repositories">All repositories ↗</a>
+        </div>
+        <div class="projects" id="project-list"></div>
+      </section>
+
+      <!-- Education + languages + download -->
+      <section class="bottom" aria-label="Education and languages">
+        <article class="card" aria-labelledby="edu-h">
+          <h2 id="edu-h" class="h2">Education</h2>
+          <div class="edu" id="edu"></div>
+        </article>
+        <article class="card" aria-labelledby="lang-h">
+          <h2 id="lang-h" class="h2">Languages</h2>
+          <ul class="langs" id="langs"></ul>
+        </article>
+        <article class="card cta">
+          <h2 class="h2">Two-page CV</h2>
+          <p>The same story on two A4 pages, ready to print or attach.</p>
+          <a class="btn btn--accent" href="cv/bruno-silva-cv.pdf" download>Download PDF</a>
+        </article>
+      </section>
+
+      <noscript><p class="card">This page needs JavaScript. The <a href="cv/bruno-silva-cv.pdf">two-page CV (PDF)</a> has the same content.</p></noscript>
+    </main>
+
+    <footer class="foot mono">
+      <span id="updated"></span>
+      <a href="https://github.com/brunoajsilva/brunoajsilva">Source on GitHub</a>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

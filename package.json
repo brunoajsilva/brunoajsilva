@@ -1,0 +1,11 @@
+{
+  "name": "brunoajsilva-cv",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:pdf": "node scripts/build-pdf.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.49.1"
+  }
+}
