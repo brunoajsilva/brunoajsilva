@@ -2,7 +2,7 @@
 
 **.NET Lead & Senior Back-End Consultant** · Coimbra, Portugal
 
-I lead back-end development across four business units at a private bank in retail banking (via ITSector). We build the micro-services behind the bank's mobile app flows, used by 2M+ customers: personal data, cards lifecycle, salary advances and personal savings.
+I lead back-end development across four business units at a private bank in retail banking. I build the micro-services behind the bank's mobile app flows, used by 2M+ customers: personal data, cards lifecycle, salary advances, personal savings, among others.
 
 I've worked with .NET for 10+ years, from my first internships to technical director of a software company. In my own time I build developer tools and products, and publish them here.
 
